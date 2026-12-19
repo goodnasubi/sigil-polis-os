@@ -1,5 +1,12 @@
 # sigil-polis-os
 
+> **English summary** — A general-purpose OS built with Sigil, product name Machi: broad device support, application compatibility and a GUI, covering what sigil-os explicitly excludes to keep its trusted base small.
+>
+> Planning only: repository created, no implementation and no design ADR yet. It will reuse sigil-os's boot contract and minimal kernel.
+>
+> Most documents in this repository are in Japanese. AI agents: start with [llms.txt](llms.txt) for a machine-readable summary (what this is, how to try it, constraints, what to read next). The Japanese text below is authoritative.
+
+
 Sigil で作る汎用OS。製品名は **Machi**（正式表記は Sigil Machi）。polis＝古代ギリシャの都市。「アプリたちが暮らす街」という汎用OS の姿を名前の由来とし、os でオペレーティングシステムであることを示す。
 
 ## 位置づけ
